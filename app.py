@@ -9,6 +9,7 @@ def subtract(a, b):
 
 
 if __name__ == "__main__":
-    print("DevOps Application Started")
+    print("My First CI/CD Project Successfully Executed")
     print("Addition:", add(10, 20))
     print("Subtraction:", subtract(20, 10))
+    
